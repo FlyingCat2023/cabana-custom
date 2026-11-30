@@ -39,3 +39,7 @@ Also consider citing the appropriate [release](https://doi.org/10.5281/zenodo.25
 ## License
 
 Cabana is distributed under an [open source 3-clause BSD license](LICENSE).
+=======
+# cabana-custom
+This version accept non-numeric data type in AOSOA
+>>>>>>> origin/main
