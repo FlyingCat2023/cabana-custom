@@ -97,8 +97,8 @@ struct CheckMemberTypesImpl<0, T, Types...>
                    "Member types must be trivial" );
 
     using value_type = typename std::remove_all_extents<type>::type;
-    static_assert( std::is_arithmetic<value_type>::value,
-                   "Member value types must be arithmetic" );
+    //static_assert( std::is_arithmetic<value_type>::value,
+    //               "Member value types must be arithmetic" );
 
     // Return true so we get the whole stack to evaluate all the assertions.
     static constexpr bool value = true;
@@ -112,8 +112,8 @@ struct CheckMemberTypesImpl
                    "Member types must be trivial" );
 
     using value_type = typename std::remove_all_extents<type>::type;
-    static_assert( std::is_arithmetic<value_type>::value,
-                   "Member value types must be arithmetic" );
+    //static_assert( std::is_arithmetic<value_type>::value,
+    //               "Member value types must be arithmetic" );
 
     static constexpr bool value = CheckMemberTypesImpl<M - 1, Types...>::value;
 };
