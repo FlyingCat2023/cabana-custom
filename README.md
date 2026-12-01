@@ -42,4 +42,3 @@ Cabana is distributed under an [open source 3-clause BSD license](LICENSE).
 =======
 # cabana-custom
 This version accept non-numeric data type in AOSOA
->>>>>>> origin/main
